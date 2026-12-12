@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Вход — TechStore</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <a href="index.html"
+               class="text-2xl font-bold text-blue-600">
+                TechStore
+            </a>
+
+            <a href="register.html"
+               class="text-blue-600 hover:text-blue-800 font-medium">
+                Регистрация
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- Login Form -->
+    <main class="flex-1 flex items-center justify-center px-6 py-12">
+
+        <section class="w-full max-w-md bg-white p-8 rounded-2xl shadow-lg">
+
+            <div class="text-center mb-8">
+
+                <h1 class="text-3xl font-bold mb-3">
+                    Добро пожаловать!
+                </h1>
+
+                <p class="text-gray-500">
+                    Войдите в свой аккаунт TechStore
+                </p>
+
+            </div>
+
+
+            <form action="dashboard.html" method="get">
+
+                <!-- Email -->
+                <div class="mb-5">
+
+                    <label for="email"
+                           class="block font-medium mb-2">
+                        E-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+                    >
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="mb-5">
+
+                    <label for="password"
+                           class="block font-medium mb-2">
+                        Пароль
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Введите пароль"
+                        minlength="6"
+                        required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+                    >
+
+                </div>
+
+
+                <!-- Remember Me -->
+                <div class="flex items-center justify-between mb-6">
+
+                    <label class="flex items-center gap-2 text-gray-600">
+
+                        <input
+                            type="checkbox"
+                            name="remember"
+                            class="w-4 h-4 accent-blue-600"
+                        >
+
+                        Запомнить меня
+
+                    </label>
+
+                </div>
+
+
+                <!-- Submit Button -->
+                <button
+                    type="submit"
+                    class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 focus:ring-4 focus:ring-blue-200 transition"
+                >
+                    Войти
+                </button>
+
+            </form>
+
+
+            <!-- Registration Link -->
+            <p class="text-center text-gray-500 mt-6">
+
+                Нет аккаунта?
+
+                <a href="register.html"
+                   class="text-blue-600 font-semibold hover:underline">
+                    Зарегистрируйтесь
+                </a>
+
+            </p>
+
+
+            <div class="text-center mt-6">
+
+                <a href="index.html"
+                   class="text-sm text-gray-500 hover:text-blue-600">
+                    ← Вернуться на главную
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center py-5">
+
+        <p>© 2026 TechStore. Все права защищены.</p>
+
+    </footer>
+
+</body>
+</html>

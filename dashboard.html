@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Личный кабинет — TechStore</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <a href="index.html"
+               class="text-2xl font-bold text-blue-600">
+                TechStore
+            </a>
+
+            <div class="flex gap-5 items-center">
+
+                <a href="index.html"
+                   class="hover:text-blue-600">
+                    Главная
+                </a>
+
+                <a href="login.html"
+                   class="text-red-500 hover:text-red-700">
+                    Выйти
+                </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Dashboard -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-12">
+
+        <!-- Welcome -->
+        <section class="mb-10">
+
+            <h1 class="text-3xl md:text-4xl font-bold mb-3">
+                Добро пожаловать в TechStore!
+            </h1>
+
+            <p class="text-gray-500">
+                Здесь вы можете управлять своими покупками.
+            </p>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+
+            <!-- Balance -->
+            <article class="bg-white p-6 rounded-2xl shadow-md">
+
+                <div class="text-blue-600 text-3xl mb-3">
+                    ★
+                </div>
+
+                <h2 class="text-gray-500 mb-2">
+                    Бонусный баланс
+                </h2>
+
+                <p class="text-3xl font-bold">
+                    1 500 сом
+                </p>
+
+            </article>
+
+
+            <!-- Orders -->
+            <article class="bg-white p-6 rounded-2xl shadow-md">
+
+                <div class="text-blue-600 text-3xl mb-3">
+                    📦
+                </div>
+
+                <h2 class="text-gray-500 mb-2">
+                    Мои заказы
+                </h2>
+
+                <p class="text-3xl font-bold">
+                    3 заказа
+                </p>
+
+            </article>
+
+
+            <!-- Cart -->
+            <article class="bg-white p-6 rounded-2xl shadow-md">
+
+                <div class="text-blue-600 text-3xl mb-3">
+                    🛒
+                </div>
+
+                <h2 class="text-gray-500 mb-2">
+                    Корзина
+                </h2>
+
+                <p class="text-3xl font-bold">
+                    2 товара
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- Recent Orders -->
+        <section class="bg-white p-6 rounded-2xl shadow-md mb-10">
+
+            <h2 class="text-2xl font-bold mb-6">
+                Последние покупки
+            </h2>
+
+            <div class="overflow-x-auto">
+
+                <table class="w-full text-left">
+
+                    <thead>
+                        <tr class="border-b text-gray-500">
+                            <th class="py-4">Товар</th>
+                            <th class="py-4">Дата</th>
+                            <th class="py-4">Цена</th>
+                            <th class="py-4">Статус</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="border-b">
+                            <td class="py-4 font-medium">
+                                MacBook Air
+                            </td>
+
+                            <td class="py-4 text-gray-500">
+                                10.12.2026
+                            </td>
+
+                            <td class="py-4">
+                                95 000 сом
+                            </td>
+
+                            <td class="py-4 text-green-600">
+                                Доставлен
+                            </td>
+                        </tr>
+
+
+                        <tr class="border-b">
+                            <td class="py-4 font-medium">
+                                AirPods Pro
+                            </td>
+
+                            <td class="py-4 text-gray-500">
+                                08.12.2026
+                            </td>
+
+                            <td class="py-4">
+                                22 000 сом
+                            </td>
+
+                            <td class="py-4 text-blue-600">
+                                В пути
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td class="py-4 font-medium">
+                                iPhone 16
+                            </td>
+
+                            <td class="py-4 text-gray-500">
+                                05.12.2026
+                            </td>
+
+                            <td class="py-4">
+                                85 000 сом
+                            </td>
+
+                            <td class="py-4 text-green-600">
+                                Доставлен
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Continue Shopping -->
+        <section class="bg-blue-600 text-white p-8 rounded-2xl text-center">
+
+            <h2 class="text-2xl font-bold mb-3">
+                Хотите что-нибудь купить?
+            </h2>
+
+            <p class="mb-6 text-blue-100">
+                Посмотрите наш каталог современной электроники.
+            </p>
+
+            <a href="index.html"
+               class="inline-block bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                Перейти в магазин
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center py-5">
+
+        <p>© 2026 TechStore. Все права защищены.</p>
+
+    </footer>
+
+</body>
+</html>
