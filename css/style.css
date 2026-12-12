@@ -1,34 +1,116 @@
-/* 9. Адаптивность для мобильных устройств */
-@media (max-width: 767px) {
-    .cards {
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
 
-    .card {
-        width: 100%;
-        box-sizing: border-box;
-    }
+/* Подключение шрифта */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-    .hero {
-        padding: 30px 16px;
-    }
 
-    button,
-    a {
-        min-height: 40px;
-    }
+/* 1. CSS-переменные */
+:root {
+    --color-primary: #2563eb;
+    --color-bg: #f9fafb;
+    --color-text: #111827;
+    --color-white: #ffffff;
+    --radius: 16px;
 }
 
-/* 10. Адаптация изображений */
-.card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: var(--radius);
-}
 
-/* 11. Предотвращение горизонтальной прокрутки */
+/* Общие стили */
 body {
-    overflow-x: hidden;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    margin: 0;
+}
+
+
+/* 2. Позиционирование шапки */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+
+/* 3. Анимация */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Анимация главного блока */
+.hero {
+    animation: fadeUp 0.8s ease-out;
+}
+
+
+/* 4. CSS Grid */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+
+/* 5. Карточки товаров */
+.card {
+    position: relative;
+    border-radius: var(--radius);
+    background-color: var(--color-white);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Значки на карточках */
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* 6. Плавные эффекты кнопок */
+button,
+a {
+    transition: all 0.3s ease;
+}
+
+
+/* Дополнительный эффект наведения */
+button:hover,
+.card a:hover {
+    transform: translateY(-2px);
+}
+
+
+/* 7. Адаптивность: планшеты */
+@media (min-width: 768px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* 8. Адаптивность: компьютеры */
+@media (min-width: 1280px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
